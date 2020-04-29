@@ -3,3 +3,5 @@
 ## [April 17th, 2020 Wiki Page](https://github.com/mdaiello/y10webdev/wiki/April-17th,-2020)
 
 ## [April 21st, 2020 Wiki Page](https://github.com/mdaiello/y10webdev/wiki/April-21st,-2020)
+
+## [April 27th, 2020 Wiki Page](https://github.com/mdaiello/y10webdev/wiki/April-27th,-2020)
