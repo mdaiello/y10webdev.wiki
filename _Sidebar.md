@@ -12,5 +12,5 @@
 
 ## [May 11th, 2020 Wiki Page](https://github.com/mdaiello/y10webdev/wiki/May-7th,-2020)
 
-## [(1 Week, 1 WP #1)](https://github.com/mdaiello/y10webdev/wiki/(1 Week, 1 WP #1))
+## [(1 Week, 1 WP #1)](https://github.com/mdaiello/y10webdev/wiki/1-Week,-1-WP-%231)
 
