@@ -21,3 +21,6 @@
 ## [(1 Week, 1 WP #4)](https://github.com/mdaiello/y10webdev/wiki/(1-Week,-1-WP-%234))
 
 ## [(1 Week, 1 WP #5)](https://github.com/mdaiello/y10webdev/wiki/(1-Week,-1-WP-%235))
+
+## [Final Wiki](https://github.com/mdaiello/y10webdev/wiki/Final-Wiki-for-Project)
+
